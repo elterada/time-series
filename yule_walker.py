@@ -31,3 +31,6 @@ for t in range(2,n):
     X[t] = 0.6 * X[t-1] + 0.3 * X[t-2] + eps[t] #this leaves the first 2 values 0
 
 phi, sigma2 = yule_walker(X, 2)
+
+print('AR poly. coefficient estimates:', phi) #should be close to [0.6, 0.3]
+print('Noise variance estimate:', sigma2) #should be close to 1
