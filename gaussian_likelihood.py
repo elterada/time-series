@@ -1,5 +1,4 @@
 import numpy as np
-import scipy.optimize
 from scipy.linalg import toeplitz
 from scipy.stats import multivariate_normal
 from scipy.optimize import minimize
